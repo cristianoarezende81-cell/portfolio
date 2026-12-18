@@ -5,6 +5,6 @@ Projeto do curso Técnico em Desenvolvimento de Sistemas.
 - HTML e CSS
 - Git e GitHub
 ## Autor
-Nome do estudante
+Cristiano Rezende
 ## Como executar
 Abra index.html no navegador.
